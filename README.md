@@ -4,7 +4,7 @@ A multi-mode capture plugin for QField — photo, video, audio, sketch, and
 voice/text notes, all from one toolbar button. Configurable target layer,
 media field, notes field, and default tap action.
 
-Install: <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/bf9d3264-5a2d-41c9-9c01-b3811e9c1d0d" />
+Install: <img width="80" height="80" alt="Install QR code" src="install_qr.png" />
 
 This fork extends the [original plugin by opengisch](https://github.com/opengisch/qfield-snap)
 with multiple capture modes and a setup dialogue.
@@ -83,8 +83,14 @@ Long-press always opens the setup dialogue regardless of this setting.
    - Install [QField on your device](https://qfield.org/get).
 
 2. **Install the plugin:**
+   - In QField: **Settings → Plugins → Install plugin from URL**, paste the link
+     below, or tap the QR icon in the box and scan the QR code at the top:
+     `https://github.com/TyHol/qfield-snap-configurable/releases/latest/download/qfield-snap-configurable.zip`
+   - Earlier releases installed under a folder named after their zip (e.g.
+     `qfield-snap-configurable-v1.4_beta`). If QField lists Snap! twice, uninstall
+     the older copy once.
    - See [QField plugin documentation](https://docs.qfield.org/how-to/plugins/)
-     for how to sideload a plugin from a local folder or URL.
+     for other ways to sideload a plugin.
 
 ## Usage
 
